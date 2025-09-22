@@ -78,6 +78,7 @@ Sebelum memulai, pastikan Anda sudah memiliki perangkat lunak berikut terinstal 
 4.  **Konfigurasi Database**
     * Buka file `.env` yang baru saja Anda buat dengan teks editor.
     * Pastikan server lokal Anda (XAMPP/MAMP) sudah berjalan.
+    * Bisa gunakan file tonggeret.sql sebagai contoh database yang bisa di export
     * Buat database baru di **phpMyAdmin** dengan nama (contoh: `tonggeret`).
     * Sesuaikan konfigurasi database di dalam file `.env`:
         ```
