@@ -41,5 +41,65 @@ Sebagai **Frontend dan Partial Backend Developer**, tanggung jawab utama saya da
 * Menangani sebagian logika backend, termasuk membuat skema database, mengelola proses CRUD (Create, Read, Update, Delete) untuk data film dan ulasan, serta mengimplementasikan sistem autentikasi pengguna.
 
 
+---
+
+## ## ⚙️ Cara Menjalankan Proyek Secara Lokal
+
+Berikut adalah langkah-langkah untuk menginstal dan menjalankan proyek ini di lingkungan lokal Anda.
+
+### ### ✅ Prasyarat
+Sebelum memulai, pastikan Anda sudah memiliki perangkat lunak berikut terinstal di komputer Anda:
+* **PHP** (versi 8.1 atau lebih baru)
+* **Composer**
+* **Server Lokal** (seperti XAMPP, MAMP, atau WAMP)
+* **Git**
+
+---
+### ### 🚀 Instalasi
+1.  **Clone Repository**
+    Buka terminal atau Git Bash, lalu clone repository ini ke direktori lokal Anda.
+    ```bash
+    git clone [https://github.com/Atreus883/Tonggerett_final.git](https://github.com/Atreus883/Tonggerett_final.git)
+    cd Tonggerett_final
+    ```
+
+2.  **Install Dependensi PHP**
+    Jalankan Composer untuk mengunduh semua library yang dibutuhkan oleh proyek.
+    ```bash
+    composer install
+    ```
+
+3.  **Setup File `.env`**
+    Salin file `env` menjadi `.env`. File ini digunakan untuk menyimpan semua konfigurasi environment Anda.
+    ```bash
+    cp env .env
+    ```
+
+4.  **Konfigurasi Database**
+    * Buka file `.env` yang baru saja Anda buat dengan teks editor.
+    * Pastikan server lokal Anda (XAMPP/MAMP) sudah berjalan.
+    * Buat database baru di **phpMyAdmin** dengan nama (contoh: `tonggeret`).
+    * Sesuaikan konfigurasi database di dalam file `.env`:
+        ```
+        database.default.hostname = localhost
+        database.default.database = tonggeret
+        database.default.username = root
+        database.default.password = 
+        database.default.DBDriver = MySQLi
+        ```
+    * Pastikan Anda juga mengisi `TMDB_API_KEY` di dalam file `.env`.
+
+5.  **Jalankan Migrasi Database**
+    Perintah ini akan secara otomatis membuat semua tabel yang dibutuhkan di dalam database Anda.
+    ```bash
+    php spark migrate
+    ```
+
+6.  **Jalankan Server Development**
+    Proyek Anda siap dijalankan! Gunakan perintah `spark` untuk memulai server.
+    ```bash
+    php spark serve
+    ```
+    Aplikasi sekarang berjalan dan bisa diakses di **http://localhost:8080**.
 
 ---
