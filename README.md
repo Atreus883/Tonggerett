@@ -43,11 +43,11 @@ Sebagai **Frontend dan Partial Backend Developer**, tanggung jawab utama saya da
 
 ---
 
-## ## ⚙️ Cara Menjalankan Proyek Secara Lokal
+## ⚙️ Cara Menjalankan Proyek Secara Lokal
 
 Berikut adalah langkah-langkah untuk menginstal dan menjalankan proyek ini di lingkungan lokal Anda.
 
-### ### ✅ Prasyarat
+### ✅ Prasyarat
 Sebelum memulai, pastikan Anda sudah memiliki perangkat lunak berikut terinstal di komputer Anda:
 * **PHP** (versi 8.1 atau lebih baru)
 * **Composer**
@@ -55,7 +55,7 @@ Sebelum memulai, pastikan Anda sudah memiliki perangkat lunak berikut terinstal 
 * **Git**
 
 ---
-### ### 🚀 Instalasi
+### 🚀 Instalasi
 1.  **Clone Repository**
     Buka terminal atau Git Bash, lalu clone repository ini ke direktori lokal Anda.
     ```bash
